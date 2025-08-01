@@ -1,0 +1,16 @@
+[project]
+name = "appendix-1"
+version = "0.1.0"
+description = "Creating a Document and appending images to it"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pydantic[dotenv]>=2.11.7",
+    "pydantic-settings>=2.10.1",
+    "requests>=2.31.0",
+]
+
+[dependency-groups]
+dev = [
+    "black>=25.1.0",
+]
